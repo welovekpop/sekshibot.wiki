@@ -54,4 +54,4 @@ SekshiBot uses a simple format to express time spans (durations). Combine a numb
 | M | month |
 | y | year |
 
-[time spans]: #Time-Spans
+[time spans]: #time-spans
