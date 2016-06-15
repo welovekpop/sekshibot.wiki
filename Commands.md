@@ -24,3 +24,34 @@ These commands can only be used by moderators:
 |---------|-------------|---------|
 | `!addemote <emote> <url>` | Add a new emote link. | `!addemote lol https://my-website.com/lol.png` |
 | `!delemote <emote>` | Remove an emote. | |
+
+# Karma
+
+| Command | Description | Example |
+|---------|-------------|---------|
+| `!bump <user> <reason>` | Give someone 1 karma. | `!bump @Kelly-QT for this cool song` |
+| `!thump <user> <reason>` | Take 1 karma away. | `!thump @ReAnna for this weird song` |
+| `!karma` | Check how much karma you collected during the past 7 days. | `!karma` → `@ReAnna you have 2 karma from the past 7 days.` |
+| `!karma <timespan>` | Check how much karma you collected during some [custom timeframe][time spans]. | `!karma f` → `@ReAnna you have 106 karma.` |
+
+# Time Spans
+
+SekshiBot uses a simple format to express time spans (durations). Combine a number with a span character to express a duration:
+
+- `2h` = 2 hours
+- `7m` = 7 minutes
+- `7M` = 7 months
+- `w` = 1 week
+- `f` = Forever
+
+| Character | Duration |
+|-----------|----------|
+| s | second |
+| m | minute |
+| h | hour |
+| d | day |
+| w | week |
+| M | month |
+| y | year |
+
+[time spans]: #Time-Spans
