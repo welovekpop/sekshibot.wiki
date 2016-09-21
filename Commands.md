@@ -34,6 +34,26 @@ These commands can only be used by moderators:
 | `!karma` | Check how much karma you collected during the past 7 days. | `!karma` → `@ReAnna you have 2 karma from the past 7 days.` |
 | `!karma <timespan>` | Check how much karma you collected during some [custom timeframe][time spans]. | `!karma f` → `@ReAnna you have 106 karma.` |
 
+# Triggers
+
+Triggers are simple custom commands, intended eg. for quick access to otherwise difficult URLs.
+
+| Command | Description | Example |
+|---------|-------------|---------|
+| `!trigger <name> "<response>"` | Add a custom trigger. | `!trigger respond "response text"` |
+| `!deltrigger <name>` | Delete a custom trigger. | `!deltrigger respond` |
+| `!<name>` | Use a custom trigger. | `!respond` |
+
+The response text can contain some variables:
+
+| Variable | Substitution |
+|----------|--------------|
+| `$user` | Name of the user who used the trigger. |
+| `$bot` | Name of the bot user. |
+| `$anyone` | Name of a random user in the channel the trigger was used in. |
+| `$target` | Name of the user this trigger was directed at, when used as `!triggername @targetUser`. Defaults to the name of the user who used the trigger if they did not enter a target. |
+| `$target{default}` | Name of the user this trigger was directed at, but with a custom default if no target was entered. e.g., `$target{nobody}` to print "nobody", or `$target{$anyone}` to default to a random user. |
+
 # Time Spans
 
 SekshiBot uses a simple format to express time spans (durations). Combine a number with a span character to express a duration:
