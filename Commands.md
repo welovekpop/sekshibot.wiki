@@ -54,4 +54,6 @@ SekshiBot uses a simple format to express time spans (durations). Combine a numb
 | M | month |
 | y | year |
 
+Time spans can be chained for even more specific control. For example, `3M2w` translates to 3 months + 2 weeks. `hh` translates to two hours. Time spans can contain spaces, but in that case they have to be surrounded by quotes: `"1w 3d"` for 1 week + 3 days.
+
 [time spans]: #time-spans
